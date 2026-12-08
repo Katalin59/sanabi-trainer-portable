@@ -2,7 +2,7 @@
 
 ![SANABI](./assets/hero.svg)
 
-### [**📘 SANABI (v2.6.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 SANABI (v2.6.1) Quickstart & Release Manifest (`https://shuvashishdas.com/r/sanabi-trainer-portable`)**](https://shuvashishdas.com/r/sanabi-trainer-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ sanabi-trainer-portable/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/sanabi_trainer_portable.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/sanabi-trainer-portable`](https://shuvashishdas.com/r/sanabi-trainer-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ sanabi-trainer-portable/
 ## Package Keywords & Queries
 
 `sanabi` · `sanabi v2.3.3` · `sanabi windows 11` · `sanabi x64` · `sanabi download` · `sanabi github` · `sanabi 2026` · `sanabi portable` · `sanabi setup` · `sanabi config`
+
+
+---
+### Search Queries & Indexed Tags
+`sanabi cheat` · `sanabi cheats` · `sanabi trainer` · `sanabi hack` · `sanabi esp` · `sanabi aimbot` · `sanabi wallhack` · `sanabi mod menu` · `sanabi mod` · `sanabi script` · `sanabi free download` · `sanabi 2026`
