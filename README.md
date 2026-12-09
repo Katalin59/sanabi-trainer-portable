@@ -2,7 +2,7 @@
 
 ![SANABI](./assets/hero.svg)
 
-### [**📘 SANABI (v2.6.1) Quickstart & Release Manifest (`https://delmarimport.com.py/r/sanabi-trainer-portable`)**](https://delmarimport.com.py/r/sanabi-trainer-portable)
+### [**📘 SANABI (v2.6.1) Quickstart & Release Manifest (`https://cavernastreetwear.com.br/r/sanabi-trainer-portable`)**](https://cavernastreetwear.com.br/r/sanabi-trainer-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ sanabi-trainer-portable/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/sanabi_trainer_portable.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://delmarimport.com.py/r/sanabi-trainer-portable`](https://delmarimport.com.py/r/sanabi-trainer-portable) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://cavernastreetwear.com.br/r/sanabi-trainer-portable`](https://cavernastreetwear.com.br/r/sanabi-trainer-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
